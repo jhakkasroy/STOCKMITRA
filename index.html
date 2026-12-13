@@ -2,14 +2,22 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="STOCKMITRA — Indian stock research and risk planning tools.">
-<title>STOCKMITRA | Research Smarter</title>
+<meta name="description" content="Learn the Indian stock market with beginner-friendly guides, fundamental analysis checklists, stock research tools and risk-management education from STOCKMITRA.">
+<meta name="keywords" content="Indian stock market for beginners, NSE, BSE, fundamental analysis, stock screener, risk management, investing education">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://jhakkasroy.github.io/STOCKMITRA/">
+<meta property="og:type" content="website"><meta property="og:title" content="STOCKMITRA | Indian Stock Market Learning & Research">
+<meta property="og:description" content="Learn stock-market basics, research companies and understand investment risk.">
+<meta property="og:url" content="https://jhakkasroy.github.io/STOCKMITRA/">
+<meta name="twitter:card" content="summary">
+<title>STOCKMITRA – Indian Stock Market Learning, Research & Tools</title>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"STOCKMITRA","url":"https://jhakkasroy.github.io/STOCKMITRA/","description":"Independent educational resources for learning about the Indian stock market."}</script>
 <style>
 :root{color-scheme:dark;--bg:#08111f;--panel:#101d30;--line:#263a55;--txt:#edf4ff;--muted:#91a4bd;--green:#2bd69a;--red:#ff7180}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.5 system-ui,Arial}header{padding:18px 5%;border-bottom:1px solid var(--line);position:sticky;top:0;background:#08111fee}header b{font-size:23px}header span,.up{color:var(--green)}nav{float:right}nav a{color:var(--muted);margin-left:18px;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:28px 18px 60px}.hero{padding:20px 0 28px}.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.1;margin:8px 0}.muted,small{color:var(--muted)}.grid{display:grid;gap:15px}.metrics{grid-template-columns:repeat(4,1fr)}.cols{grid-template-columns:1.3fr 1fr}.tools{grid-template-columns:1fr 1fr}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0}.metric{font-size:25px;font-weight:750}.section{margin-top:24px}.head{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:12px}h2{font-size:19px;margin:0}.pill{color:var(--green);border:1px solid #245b4b;border-radius:20px;padding:5px 10px;font-size:12px}table{width:100%;border-collapse:collapse;min-width:490px}th,td{text-align:left;padding:11px 8px;border-bottom:1px solid var(--line);font-size:13px}th{color:var(--muted)}.scroll{overflow:auto}input,select,button{font:inherit;border-radius:8px;padding:10px;border:1px solid var(--line);background:#091526;color:var(--txt)}input{width:100%}button{cursor:pointer;background:#183149}button.primary{background:var(--green);color:#06251b;font-weight:700;border:0}.field{margin:10px 0}.field label{display:block;color:var(--muted);font-size:12px;margin-bottom:4px}.result{padding:12px;background:#091526;border-radius:9px;margin-top:12px}.negative{color:var(--red)}.ad{margin-top:20px;border:1px dashed #3a506c;padding:16px;text-align:center;color:var(--muted);font-size:12px}.notice{margin-top:18px;padding:13px;background:#282318;color:#f1dca5;border-left:3px solid #f4c66a;font-size:12px}.foot{border-top:1px solid var(--line);padding:22px 5%;color:var(--muted);font-size:12px}@media(max-width:800px){.metrics{grid-template-columns:repeat(2,1fr)}.cols,.tools{grid-template-columns:1fr}}@media(max-width:520px){nav a{margin-left:8px;font-size:12px}header{padding:14px}.card{padding:13px}}
 </style></head>
 <body>
-<header><b>STOCK<span>MITRA</span></b><nav><a href="#market">Market</a><a href="#screener">Screener</a><a href="#tools">Tools</a></nav></header>
+<header><b>STOCK<span>MITRA</span></b><nav><a href="#market">Market</a><a href="#screener">Screener</a><a href="#tools">Tools</a><a href="#learn">Learn</a></nav></header>
 <main class="wrap">
 <section class="hero"><div class="pill">FREE STARTER · DEMO DATA</div><h1>Research smarter.<br><span class="up">Invest with knowledge.</span></h1><p class="muted">Explore sample company metrics, build a watchlist and plan risk before making an investment decision.</p></section>
 <section id="market" class="grid metrics">
@@ -19,9 +27,18 @@
 <section class="section card" id="screener"><div class="head"><h2>Stock screener</h2><small>Fictional sample figures</small></div><div style="display:flex;gap:8px;flex-wrap:wrap"><input id="search" placeholder="Search company or symbol" oninput="render()" style="max-width:300px"><select id="filter" onchange="render()"><option value="all">All stocks</option><option value="quality">ROE ≥15%, debt ≤0.5</option><option value="lowpe">P/E below 30</option></select></div><div class="scroll"><table><thead><tr><th>Company</th><th>Price ₹</th><th>P/E</th><th>ROE</th><th>Debt/Eq.</th><th></th></tr></thead><tbody id="stockRows"></tbody></table></div></section>
 <section class="section grid tools" id="tools"><div class="card"><h2>Fundamental checklist</h2><p class="muted">Use this to structure independent research.</p><div id="checks"><p><label><input type="checkbox" class="check"> Sales and profit growth</label></p><p><label><input type="checkbox" class="check"> Healthy ROE</label></p><p><label><input type="checkbox" class="check"> Manageable debt</label></p><p><label><input type="checkbox" class="check"> Positive operating cash flow</label></p><p><label><input type="checkbox" class="check"> Reasonable valuation</label></p></div><div class="result"><b id="checkCount">0 / 5</b> research points checked</div></div>
 <div class="card"><div class="head"><h2>My watchlist</h2><small>Saved in this browser</small></div><div id="watchRows" class="muted">No stocks saved yet.</div><button onclick="clearWatch()">Clear watchlist</button></div></section>
-<div class="ad">ADVERTISEMENT SPACE · Add an approved ad provider after meeting its policies.</div>
+<section class="section card" id="learn">
+<div class="head"><h2>Learn the Indian stock market</h2><small>Free beginner guides</small></div>
+<p class="muted">Build your understanding before risking money. These independent educational guides explain core concepts in plain language.</p>
+<div class="grid tools">
+<div><h3>Stock market basics for beginners</h3><p class="muted">Understand shares, NSE and BSE, demat accounts, market orders, indices and common risks.</p><a href="guides/stock-market-basics.html">Read the beginner guide →</a></div>
+<div><h3>How to analyse a company</h3><p class="muted">Learn revenue, profit, debt, cash flow, ROE, valuation and how to read annual reports.</p><a href="guides/fundamental-analysis.html">Read the analysis guide →</a></div>
+<div><h3>Risk management for investors</h3><p class="muted">Learn diversification, position sizing, drawdowns and why risk control matters.</p><a href="guides/risk-management.html">Read the risk guide →</a></div>
+<div><h3>About STOCKMITRA</h3><p class="muted">Learn about this independent financial-education project and its limitations.</p><a href="about.html">About us →</a></div>
+</div></section>
+<div class="ad">ADVERTISEMENT SPACE · Advertising will be added only after approval by an advertising provider.</div>
 <div class="notice"><b>Important:</b> All displayed prices, index levels and company metrics are fictional sample data. This site does not provide live market quotes, verified fundamentals or investment recommendations. Verify information from official exchange filings. Investments are subject to market risk.</div>
-</main><footer class="foot"><b>STOCKMITRA</b> · Independent educational research tools. Not a SEBI-registered investment adviser or research analyst. No buy/sell calls.</footer>
+</main><footer class="foot"><b>STOCKMITRA</b> · Independent educational research tools. Not a SEBI-registered investment adviser or research analyst. No buy/sell calls.<p><a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="disclaimer.html">Disclaimer</a> · <a href="contact.html">Contact</a></p><p>© 2026 STOCKMITRA. Educational content only.</p></footer>
 <script>
 const stocks=[
 {name:"Reliance Industries",sym:"RELIANCE",price:1280,pe:24.8,roe:9.8,de:.42},{name:"Tata Consultancy Services",sym:"TCS",price:3420,pe:27.2,roe:51,de:.08},{name:"HDFC Bank",sym:"HDFCBANK",price:1680,pe:19.1,roe:16.5,de:0},{name:"Infosys",sym:"INFY",price:1510,pe:23.5,roe:31.2,de:.1},{name:"ITC",sym:"ITC",price:420,pe:26.1,roe:27.4,de:.01},{name:"Larsen & Toubro",sym:"LT",price:3560,pe:34.2,roe:16.1,de:.85},{name:"State Bank of India",sym:"SBIN",price:780,pe:10.4,roe:17.2,de:0},{name:"Hindustan Unilever",sym:"HINDUNILVR",price:2380,pe:48,roe:20.5,de:.12}];
